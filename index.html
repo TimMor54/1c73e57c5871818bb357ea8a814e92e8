@@ -1,0 +1,725 @@
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=utf-8"/><title>Туризм, рекреационная география (5)</title><style>
+/* cspell:disable-file */
+/* webkit printing magic: print all background colors */
+html {
+	-webkit-print-color-adjust: exact;
+}
+* {
+	box-sizing: border-box;
+	-webkit-print-color-adjust: exact;
+}
+
+html,
+body {
+	margin: 0;
+	padding: 0;
+}
+@media only screen {
+	body {
+		margin: 2em auto;
+		max-width: 900px;
+		color: rgb(55, 53, 47);
+	}
+}
+
+body {
+	line-height: 1.5;
+	white-space: pre-wrap;
+}
+
+a,
+a.visited {
+	color: inherit;
+	text-decoration: underline;
+}
+
+.pdf-relative-link-path {
+	font-size: 80%;
+	color: #444;
+}
+
+h1,
+h2,
+h3 {
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+	font-weight: 600;
+	margin-bottom: 0;
+}
+
+/* Override strong tags inside headings to maintain consistent weight */
+h1 strong,
+h2 strong,
+h3 strong {
+	font-weight: 600;
+}
+
+.page-title {
+	font-size: 2.5rem;
+	font-weight: 700;
+	margin-top: 0;
+	margin-bottom: 0.75em;
+}
+
+h1 {
+	font-size: 1.875rem;
+	margin-top: 1.875rem;
+}
+
+h2 {
+	font-size: 1.5rem;
+	margin-top: 1.5rem;
+}
+
+h3 {
+	font-size: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.source {
+	border: 1px solid #ddd;
+	border-radius: 3px;
+	padding: 1.5em;
+	word-break: break-all;
+}
+
+.callout {
+	border-radius: 10px;
+	padding: 1rem;
+}
+
+figure {
+	margin: 1.25em 0;
+	page-break-inside: avoid;
+}
+
+figcaption {
+	opacity: 0.5;
+	font-size: 85%;
+	margin-top: 0.5em;
+}
+
+mark {
+	background-color: transparent;
+}
+
+.indented {
+	padding-left: 1.5em;
+}
+
+hr {
+	background: transparent;
+	display: block;
+	width: 100%;
+	height: 1px;
+	visibility: visible;
+	border: none;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.09);
+}
+
+img {
+	max-width: 100%;
+}
+
+@media only print {
+	img {
+		max-height: 100vh;
+		object-fit: contain;
+	}
+}
+
+@page {
+	margin: 1in;
+}
+
+.collection-content {
+	font-size: 0.875rem;
+}
+
+.collection-content td {
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.column-list {
+	display: flex;
+	gap: 46px;
+}
+
+.column {
+	min-width: 0;
+	overflow: hidden;
+}
+
+.column > *:first-child {
+	margin-top: 0;
+}
+
+.table_of_contents-item {
+	display: block;
+	font-size: 0.875rem;
+	line-height: 1.3;
+	padding: 0.125rem;
+}
+
+.table_of_contents-indent-1 {
+	margin-left: 1.5rem;
+}
+
+.table_of_contents-indent-2 {
+	margin-left: 3rem;
+}
+
+.table_of_contents-indent-3 {
+	margin-left: 4.5rem;
+}
+
+.table_of_contents-link {
+	text-decoration: none;
+	opacity: 0.7;
+	border-bottom: 1px solid rgba(55, 53, 47, 0.18);
+}
+
+table,
+th,
+td {
+	border: 1px solid rgba(55, 53, 47, 0.09);
+	border-collapse: collapse;
+}
+
+table {
+	border-left: none;
+	border-right: none;
+}
+
+th,
+td {
+	font-weight: normal;
+	padding: 0.25em 0.5em;
+	line-height: 1.5;
+	min-height: 1.5em;
+	text-align: left;
+}
+
+th {
+	color: rgba(55, 53, 47, 0.6);
+}
+
+ol,
+ul {
+	margin: 0;
+	margin-block-start: 0.6em;
+	margin-block-end: 0.6em;
+}
+
+li > ol:first-child,
+li > ul:first-child {
+	margin-block-start: 0.6em;
+}
+
+ul > li {
+	list-style: disc;
+}
+
+ul.to-do-list {
+	padding-inline-start: 0;
+}
+
+ul.to-do-list > li {
+	list-style: none;
+}
+
+.to-do-children-checked {
+	text-decoration: line-through;
+	opacity: 0.375;
+}
+
+ul.toggle > li {
+	list-style: none;
+}
+
+ul {
+	padding-inline-start: 1.7em;
+}
+
+ul > li {
+	padding-left: 0.1em;
+}
+
+ol {
+	padding-inline-start: 1.6em;
+}
+
+ol > li {
+	padding-left: 0.2em;
+}
+
+.mono ol {
+	padding-inline-start: 2em;
+}
+
+.mono ol > li {
+	text-indent: -0.4em;
+}
+
+.toggle {
+	padding-inline-start: 0em;
+	list-style-type: none;
+}
+
+/* Indent toggle children */
+.toggle > li > details {
+	padding-left: 1.7em;
+}
+
+.toggle > li > details > summary {
+	margin-left: -1.1em;
+}
+
+.selected-value {
+	display: inline-block;
+	padding: 0 0.5em;
+	background: rgba(206, 205, 202, 0.5);
+	border-radius: 3px;
+	margin-right: 0.5em;
+	margin-top: 0.3em;
+	margin-bottom: 0.3em;
+	white-space: nowrap;
+}
+
+.collection-title {
+	display: inline-block;
+	margin-right: 1em;
+}
+
+.page-description {
+	margin-bottom: 2em;
+}
+
+.simple-table {
+	margin-top: 1em;
+	font-size: 0.875rem;
+	empty-cells: show;
+}
+.simple-table td {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table th {
+	height: 29px;
+	min-width: 120px;
+}
+
+.simple-table-header-color {
+	background: rgb(247, 246, 243);
+	color: black;
+}
+.simple-table-header {
+	font-weight: 500;
+}
+
+time {
+	opacity: 0.5;
+}
+
+.icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	max-width: 1.2em;
+	max-height: 1.2em;
+	text-decoration: none;
+	vertical-align: text-bottom;
+	margin-right: 0.5em;
+}
+
+img.icon {
+	border-radius: 3px;
+}
+
+.callout img.notion-static-icon {
+	width: 1em;
+	height: 1em;
+}
+
+.callout p {
+	margin: 0;
+}
+
+.callout h1,
+.callout h2,
+.callout h3 {
+	margin: 0 0 0.6rem;
+}
+
+.user-icon {
+	width: 1.5em;
+	height: 1.5em;
+	border-radius: 100%;
+	margin-right: 0.5rem;
+}
+
+.user-icon-inner {
+	font-size: 0.8em;
+}
+
+.text-icon {
+	border: 1px solid #000;
+	text-align: center;
+}
+
+.page-cover-image {
+	display: block;
+	object-fit: cover;
+	width: 100%;
+	max-height: 30vh;
+}
+
+.page-header-icon {
+	font-size: 3rem;
+	margin-bottom: 1rem;
+}
+
+.page-header-icon-with-cover {
+	margin-top: -0.72em;
+	margin-left: 0.07em;
+}
+
+.page-header-icon img {
+	border-radius: 3px;
+}
+
+.link-to-page {
+	margin: 1em 0;
+	padding: 0;
+	border: none;
+	font-weight: 500;
+}
+
+p > .user {
+	opacity: 0.5;
+}
+
+td > .user,
+td > time {
+	white-space: nowrap;
+}
+
+input[type="checkbox"] {
+	transform: scale(1.5);
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+p {
+	margin-top: 0.5em;
+	margin-bottom: 0.5em;
+}
+
+.image {
+	border: none;
+	margin: 1.5em 0;
+	padding: 0;
+	border-radius: 0;
+	text-align: center;
+}
+
+.code,
+code {
+	background: rgba(135, 131, 120, 0.15);
+	border-radius: 3px;
+	padding: 0.2em 0.4em;
+	border-radius: 3px;
+	font-size: 85%;
+	tab-size: 2;
+}
+
+code {
+	color: #eb5757;
+}
+
+.code {
+	padding: 1.5em 1em;
+}
+
+.code-wrap {
+	white-space: pre-wrap;
+	word-break: break-all;
+}
+
+.code > code {
+	background: none;
+	padding: 0;
+	font-size: 100%;
+	color: inherit;
+}
+
+blockquote {
+	font-size: 1em;
+	margin: 1em 0;
+	padding-left: 1em;
+	border-left: 3px solid rgb(55, 53, 47);
+}
+
+blockquote.quote-large {
+	font-size: 1.25em;
+}
+
+.bookmark {
+	text-decoration: none;
+	max-height: 8em;
+	padding: 0;
+	display: flex;
+	width: 100%;
+	align-items: stretch;
+}
+
+.bookmark-title {
+	font-size: 0.85em;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	height: 1.75em;
+	white-space: nowrap;
+}
+
+.bookmark-text {
+	display: flex;
+	flex-direction: column;
+}
+
+.bookmark-info {
+	flex: 4 1 180px;
+	padding: 12px 14px 14px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+}
+
+.bookmark-image {
+	width: 33%;
+	flex: 1 1 180px;
+	display: block;
+	position: relative;
+	object-fit: cover;
+	border-radius: 1px;
+}
+
+.bookmark-description {
+	color: rgba(55, 53, 47, 0.6);
+	font-size: 0.75em;
+	overflow: hidden;
+	max-height: 4.5em;
+	word-break: break-word;
+}
+
+.bookmark-href {
+	font-size: 0.75em;
+	margin-top: 0.25em;
+}
+
+.sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol"; }
+.code { font-family: "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace; }
+.serif { font-family: Lyon-Text, Georgia, ui-serif, serif; }
+.mono { font-family: iawriter-mono, Nitti, Menlo, Courier, monospace; }
+.pdf .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK JP'; }
+.pdf:lang(zh-CN) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK SC'; }
+.pdf:lang(zh-TW) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK TC'; }
+.pdf:lang(ko-KR) .sans { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI Variable Display", "Segoe UI", Helvetica, "Apple Color Emoji", "Noto Sans Arabic", "Noto Sans Hebrew", Arial, sans-serif, "Segoe UI Emoji", "Segoe UI Symbol", 'Twemoji', 'Noto Color Emoji', 'Noto Sans CJK KR'; }
+.pdf .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .code { font-family: Source Code Pro, "SFMono-Regular", Menlo, Consolas, "PT Mono", "Liberation Mono", Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.pdf .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK JP'; }
+.pdf:lang(zh-CN) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK SC'; }
+.pdf:lang(zh-TW) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK TC'; }
+.pdf:lang(ko-KR) .serif { font-family: PT Serif, Lyon-Text, Georgia, ui-serif, serif, 'Twemoji', 'Noto Color Emoji', 'Noto Serif CJK KR'; }
+.pdf .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK JP'; }
+.pdf:lang(zh-CN) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK SC'; }
+.pdf:lang(zh-TW) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK TC'; }
+.pdf:lang(ko-KR) .mono { font-family: PT Mono, iawriter-mono, Nitti, Menlo, Courier, monospace, 'Twemoji', 'Noto Color Emoji', 'Noto Sans Mono CJK KR'; }
+.highlight-default {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.highlight-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.highlight-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.highlight-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.highlight-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.highlight-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.highlight-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.highlight-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.highlight-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.highlight-default_background {
+	color: rgba(44, 44, 43, 1);
+}
+.highlight-gray_background {
+	background: rgba(42, 28, 0, 0.07);
+}
+.highlight-brown_background {
+	background: rgba(139, 46, 0, 0.086);
+}
+.highlight-orange_background {
+	background: rgba(224, 101, 1, 0.129);
+}
+.highlight-yellow_background {
+	background: rgba(211, 168, 0, 0.137);
+}
+.highlight-teal_background {
+	background: rgba(0, 100, 45, 0.09);
+}
+.highlight-blue_background {
+	background: rgba(0, 124, 215, 0.094);
+}
+.highlight-purple_background {
+	background: rgba(102, 0, 178, 0.078);
+}
+.highlight-pink_background {
+	background: rgba(197, 0, 93, 0.086);
+}
+.highlight-red_background {
+	background: rgba(223, 22, 0, 0.094);
+}
+.block-color-default {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray {
+	color: rgba(125, 122, 117, 1);
+	fill: rgba(125, 122, 117, 1);
+}
+.block-color-brown {
+	color: rgba(159, 118, 90, 1);
+	fill: rgba(159, 118, 90, 1);
+}
+.block-color-orange {
+	color: rgba(210, 123, 45, 1);
+	fill: rgba(210, 123, 45, 1);
+}
+.block-color-yellow {
+	color: rgba(203, 148, 52, 1);
+	fill: rgba(203, 148, 52, 1);
+}
+.block-color-teal {
+	color: rgba(80, 148, 110, 1);
+	fill: rgba(80, 148, 110, 1);
+}
+.block-color-blue {
+	color: rgba(56, 125, 201, 1);
+	fill: rgba(56, 125, 201, 1);
+}
+.block-color-purple {
+	color: rgba(154, 107, 180, 1);
+	fill: rgba(154, 107, 180, 1);
+}
+.block-color-pink {
+	color: rgba(193, 76, 138, 1);
+	fill: rgba(193, 76, 138, 1);
+}
+.block-color-red {
+	color: rgba(207, 81, 72, 1);
+	fill: rgba(207, 81, 72, 1);
+}
+.block-color-default_background {
+	color: inherit;
+	fill: inherit;
+}
+.block-color-gray_background {
+	background: rgba(240, 239, 237, 1);
+}
+.block-color-brown_background {
+	background: rgba(245, 237, 233, 1);
+}
+.block-color-orange_background {
+	background: rgba(251, 235, 222, 1);
+}
+.block-color-yellow_background {
+	background: rgba(249, 243, 220, 1);
+}
+.block-color-teal_background {
+	background: rgba(232, 241, 236, 1);
+}
+.block-color-blue_background {
+	background: rgba(229, 242, 252, 1);
+}
+.block-color-purple_background {
+	background: rgba(243, 235, 249, 1);
+}
+.block-color-pink_background {
+	background: rgba(250, 233, 241, 1);
+}
+.block-color-red_background {
+	background: rgba(252, 233, 231, 1);
+}
+.select-value-color-default { background-color: rgba(42, 28, 0, 0.07); }
+.select-value-color-gray { background-color: rgba(28, 19, 1, 0.11); }
+.select-value-color-brown { background-color: rgba(127, 51, 0, 0.156); }
+.select-value-color-orange { background-color: rgba(196, 88, 0, 0.203); }
+.select-value-color-yellow { background-color: rgba(209, 156, 0, 0.282); }
+.select-value-color-green { background-color: rgba(0, 96, 38, 0.156); }
+.select-value-color-blue { background-color: rgba(0, 118, 217, 0.203); }
+.select-value-color-purple { background-color: rgba(92, 0, 163, 0.141); }
+.select-value-color-pink { background-color: rgba(183, 0, 78, 0.152); }
+.select-value-color-red { background-color: rgba(206, 24, 0, 0.164); }
+
+.checkbox {
+	display: inline-flex;
+	vertical-align: text-bottom;
+	width: 16;
+	height: 16;
+	background-size: 16px;
+	margin-left: 2px;
+	margin-right: 5px;
+}
+
+.checkbox-on {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20width%3D%2216%22%20height%3D%2216%22%20fill%3D%22%2358A9D7%22%2F%3E%0A%3Cpath%20d%3D%22M6.71429%2012.2852L14%204.9995L12.7143%203.71436L6.71429%209.71378L3.28571%206.2831L2%207.57092L6.71429%2012.2852Z%22%20fill%3D%22white%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+
+.checkbox-off {
+	background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%3E%0A%3Crect%20x%3D%220.75%22%20y%3D%220.75%22%20width%3D%2214.5%22%20height%3D%2214.5%22%20fill%3D%22white%22%20stroke%3D%22%2336352F%22%20stroke-width%3D%221.5%22%2F%3E%0A%3C%2Fsvg%3E");
+}
+	
+</style></head><body><article id="1c73e57c-5871-818b-b357-ea8a814e92e8" class="page sans"><header><div class="page-header-icon undefined"><img class="icon" src="baggage.svg"/></div><h1 class="page-title" dir="auto">Туризм, рекреационная география (5)</h1><p class="page-description" dir="auto"></p></header><div class="page-body"><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8138-b896-f97940a5906e" class=""><strong><span style="border-bottom:0.05em solid">Туризм </span></strong>- выезды за пределы родной страны (региона, города,…) с любыми целями, кроме трудоустройства.</p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8196-b4af-f4ce29b88d47" class="image" style="text-align:left"><a href="image.png"><img style="width:480px" src="image.png"/></a><figcaption>Карта количества фотографий, сделанных в разных точках мира</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8190-ae44-d24b91db3372" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ba-9eba-cf890c326759" class=""><strong><span style="border-bottom:0.05em solid">Туризм принято классифицировать по целям поездки:</span></strong></p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8187-947a-e7a4db4779d7" class="bulleted-list"><li style="list-style-type:disc">Рекреационный</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8185-8def-e320a26b3267" class="bulleted-list"><li style="list-style-type:disc">Познавательный</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ca-af0d-d476d38e0c16" class="bulleted-list"><li style="list-style-type:disc">Деловой</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81da-ab20-dab0c580c44e" class="bulleted-list"><li style="list-style-type:disc">Лечебно-оздоровительный</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c2-b795-fde2a522f206" class="bulleted-list"><li style="list-style-type:disc">Этнический</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8141-82cc-eb246790bbd8" class="bulleted-list"><li style="list-style-type:disc">Религиозный</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8105-8885-c8dd3b324e96" class="bulleted-list"><li style="list-style-type:disc">Игорный (игровой)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816e-9192-fdacd4b36351" class="bulleted-list"><li style="list-style-type:disc">Экологический</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8153-9f45-e4f9265c747e" class="bulleted-list"><li style="list-style-type:disc">Сельский</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8160-876f-d85d71c7e429" class="">и проч.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8114-b954-ea469e501fe6" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81bc-91b7-d68c11d9e176" class="">Статистика международного туризма:</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8159-bb05-f3909c6fdad6" class=""><strong><span style="border-bottom:0.05em solid">Страны-эмитенты (то есть те, ОТКУДА родом международные туристы):</span></strong></p></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-817c-8ba3-ed1fa692da2d" class="column-list"><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8149-a67c-f4381237d327" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-8190-82ce-e23cec86d66b" class="image"><a href="image%201.png"><img style="width:707.9910888671875px" src="image%201.png"/></a><figcaption>Размер кружка пропорционален количеству заграничных туристических поездок, совершаемых жителями конкретной страны</figcaption></figure></div></div></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8154-ad64-c22df6161651" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-812a-806a-c35532a17fc8" class="image"><a href="image%202.png"><img style="width:480px" src="image%202.png"/></a><figcaption>Сколько заграничных туристических поездок совершает 1 житель страны за год</figcaption></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8104-b54c-e538f5fdb6f5" class="">Больше всего туристических поездок а границу совершают граждане Китая и США.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817c-8d8e-d008585012ca" class="">При этом, если рассматривать удельный показатель (то есть сколько заграничных поездок в среднем совершает гражданин конкретной страны), то лидерами будут страны Европы (из-за легкости пересечения границ в ЕС). Также достаточно много путешествуют граждане стран Персидского залива.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8155-9048-fc0c6bede77e" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8198-a6fc-c74a610cd3d1" class=""><strong><span style="border-bottom:0.05em solid">Принимающие страны:</span></strong></p></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8195-945f-d45e9a569d8b" class="column-list"><div style="display:contents" dir="auto"><div id="1c73e57c-5871-81df-b2dc-e5211a76f11f" style="width:68.75%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81e0-98d4-e9ebfc57bbd6" class="image" style="text-align:left"><a href="image%203.png"><img style="width:432px" src="image%203.png"/></a><figcaption>Размер кружочка пропорционален количеству иностранных туристов, въехавших в страну за год</figcaption></figure></div></div></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-81ab-a3ab-c5f7bf3c854f" style="width:31.25%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-810a-8410-d1078e8af9e2" class="image" style="text-align:left"><a href="image%204.png"><img style="width:288px" src="image%204.png"/></a><figcaption>Топ-10 стран по количеству иностранных туристов (2023)</figcaption></figure></div></div></div></div></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-817a-a43d-cf89b6dac3c6" class="">Франция уже много лет подряд остается мировым лидером по числу иностранных туристов, приезжающих на ее территорию. Это обусловлено, в частности, разнообразием рекреационных ресурсов в этой стране (Исторические города, Горнолыжные курорты в Альпах, Пляжный отдых на Лазурном берегу и проч.)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8110-b2db-e6bf49543aaa" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81df-b79d-df1f6d8f4269" class=""><strong><span style="border-bottom:0.05em solid">Экономическая сторона вопроса:</span></strong></p></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-81d8-b24d-fcd5d455e462" class="column-list"><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8174-811b-f4f49f1e0f31" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-819e-9690-da0db1f4b1ef" class="image"><a href="image%205.png"><img style="width:421.9910888671875px" src="image%205.png"/></a><figcaption>Размер кружка пропорционален расходам иностранных туристов по стране пребывания</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b6-9a09-e0f96ff3f970" class="">Больше всего денег иностранные туристы оставляют в США. Это во многом объясняется большим числом бизнес-туристов. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-810d-b5de-cd6a958a9e31" class="">Еще из интересного - в Макао туристы тратят больше денег, чем во всём Китае. Это обусловлено развитием игорного бизнеса в этом микрогосударстве (Макао называют азиатским Лас-Вегасом).</p></div></div></div><div style="display:contents" dir="auto"><div id="1c73e57c-5871-8105-a023-edfb50af5e86" style="width:50%" class="column"><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-81f8-bcbd-d26b99440ad4" class="image"><a href="image%206.png"><img style="width:2000px" src="image%206.png"/></a><figcaption>Доля туризма в ВВП государств</figcaption></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8101-a5f8-c48da1000ba9" class=""><em><strong>1. Какая страна в мире наиболее зависима от туризма (обладает самой большой долей туризма в ВВП)?</strong></em></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8148-ad08-dc92688ec162" class=""><em><strong>2. А в Европе?</strong></em></p></div></div></div></div></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8127-b48a-c0e8fe8bf304" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81a3-810a-cea88a86dc60" class=""><strong><span style="border-bottom:0.05em solid">Самые посещаемые города мира:</span></strong></p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-810c-ba31-f2572cc8840a" class="image" style="text-align:left"><a href="image%207.png"><img style="width:432px" src="image%207.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8162-bd10-d97298124185" class=""><em><strong>3. Граждане каких стран в основном едут в Бангкок?</strong></em></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f7-a818-f6dce0a0d2ef" class=""><em><strong>4. Какие виды туризма (по цели поездки) преобладают в Гонконге, Мекке, Анталье, Макао?</strong></em></p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8108-b8fa-df8ad0c49e35" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8124-857a-fa23600dc83f" class="">Занятно, что топ самых фотографируемых городов выглядит совсем по другому (Нью-Йорк, Лондон, Париж и Рим)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8187-9970-e027c050dbac" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-810e-8540-e0471530cfaf" class=""><strong><span style="border-bottom:0.05em solid">Самые фотографируемые достопримечательности:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-818d-8157-d32f5841eb48" class="numbered-list" start="1"><li>Эйфелева башня</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81d5-9bd9-d27d7cd0233c" class="numbered-list" start="2"><li>Каппадокия</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81f7-9e74-c32de7cc9e4e" class="numbered-list" start="3"><li>Колизей и фонтан Треви</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8196-97cb-e889be9e9866" class="numbered-list" start="4"><li>Биг Бен</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81cd-8e59-e5ff9e110d51" class="">(Статистика сомнительная)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8170-a8b5-faa4418396af" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-8115-b1f3-c73b7e643106" class="">Важнейшие мировые центры некоторых видов туризма:</h2></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8125-a4fe-d274bc7e4796" class="numbered-list" start="1"><li><strong><span style="border-bottom:0.05em solid">Лечебно-оздоровительный:</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8133-82d4-c44389fca038" class="bulleted-list"><li style="list-style-type:disc">Баден-Баден (Шварцвальд, Германия)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-812a-8ec2-eb5360f2d1d5" class="bulleted-list"><li style="list-style-type:disc">Баден (Австрия)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8119-b8b0-e1a230b70fa2" class="bulleted-list"><li style="list-style-type:disc">Карловы Вары (Чехия)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8178-b1f6-f2281162a6d7" class="bulleted-list"><li style="list-style-type:disc">Район КавМинВод (Ставропольский край, Россия)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81df-aa74-f4edf8cbc0eb" class="bulleted-list"><li style="list-style-type:disc">Боржоми (Грузия)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ba-9476-eeab507af5c7" class="bulleted-list"><li style="list-style-type:disc">Курорты Мертвого моря (Израиль)</li></ul></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81a5-8aa1-ede22b282be1" class="numbered-list" start="2"><li><strong><span style="border-bottom:0.05em solid">Игорный:</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8103-9ac9-f64644a44f41" class="bulleted-list"><li style="list-style-type:disc">Лас-Вегас</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8116-942a-eba89132ecff" class="bulleted-list"><li style="list-style-type:disc">Монако и Монте-Карло</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81d5-b5a2-e8075db41efb" class="bulleted-list"><li style="list-style-type:disc">Макао</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-810a-a98a-cd51748d2f57" class="bulleted-list"><li style="list-style-type:disc">В РФ - Сочи (особенно Роза-Хутор)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81ee-bfdc-c901e7cee4b2" class="bulleted-list"><li style="list-style-type:disc">Также в последние годы Батуми (Грузия) активно развивается как центр игорного туризма. Причина - близость к границе с Турцией, где азартные игры под строгим запретом.</li></ul></div></li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81ba-83d8-cd7743122727" class="numbered-list" start="3"><li><strong><span style="border-bottom:0.05em solid">Горнолыжный:</span></strong><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-817b-a22a-efeaf21500bd" class="bulleted-list"><li style="list-style-type:disc">Франция (Гренобль, Шамони, Куршевель и проч)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8123-a6e0-e86b48e6ce16" class="bulleted-list"><li style="list-style-type:disc">Австрия (Зёльден, Цель-ам-Зее, Китцбюэль и проч)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8143-84cd-cca6ba1b46a3" class="bulleted-list"><li style="list-style-type:disc">Швейцария (Церматт и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8191-97b1-c977f703584b" class="bulleted-list"><li style="list-style-type:disc">Италия (Кортина д-Ампеццо и проч.)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816d-a885-e61802439e58" class="bulleted-list"><li style="list-style-type:disc">Грузия (Гудаури, Бакуриани)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81f2-aa62-fb2c3520b86d" class="bulleted-list"><li style="list-style-type:disc">Армения (Цахкадзор)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8159-adf2-e6a4449e5803" class="bulleted-list"><li style="list-style-type:disc">Польша (Закопане) </li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-816c-892f-f0cde458b839" class="bulleted-list"><li style="list-style-type:disc">В обоих Америках (США, Канада, Чили)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-817b-b335-f5f94fa6a583" class="bulleted-list"><li style="list-style-type:disc">в Азии (например, Каракол в Киргизии и Шымбулак в Казахстане)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81c0-abd0-d03be4b3e51b" class="bulleted-list"><li style="list-style-type:disc">Даже в Африке (!) - Афри-ски в Лесото</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81b5-941c-efa5696d1575" class="bulleted-list"><li style="list-style-type:disc">В России - Сочи (Красная Поляна, Роза-Хутор, Эстосадок), Кировск (Мурманская обл.), Шерегеш (Кемеровская обл.), Архыз (КЧР), Домбай (КЧР), Губаха (Пермский край), Южно-Сахалинск, Абзаково (Башкирия) и др. </li></ul></div></li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8171-9340-e86a06772241" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81ae-a10b-e214741b98f3" class="">Туризм в России</h2></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8102-b550-d77dcc5be8f6" class="">Туризм - достаточно важная отрасль для Российской экономики</p></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-81dc-a176-e496f4fe0070" class="bulleted-list"><li style="list-style-type:disc">более 500 тыс. рабочих мест</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8161-badd-f7fc644c6df8" class="bulleted-list"><li style="list-style-type:disc">около 2.5% ВВП (при этом прогнозируется увеличение этой доли до 5% в ближайшие годы, в основном засчет внутреннего туризма)</li></ul></div><div style="display:contents" dir="auto"><ul id="1c73e57c-5871-8103-9280-c9ff05314baf" class="bulleted-list"><li style="list-style-type:disc">В 2023 году в РФ въехало около 650 тыс. иностранных туристов</li></ul></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8179-90bd-e980886d81d8" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81be-a1ec-d9d57cc64e44" class="">Основные “поставщики” иностранных туристов для РФ - Китай, Германия, Турция, а также страны СНГ.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81b8-b079-ddf6685699fd" class="">Самые посещаемые интуристами города - Москва, СПб и Сочи.</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c1-b030-c6fac8f0b540" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-819b-85cf-c99676087ad4" class="">При этом большинство россиян предпочитают внутренний туризм международному. В 2023 году россияне совершили внутри страны 78 млн туристических поездок, а в 2024 по оценкам - более 90 млн. </p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f9-9cd7-c70228a9b5c0" class=""><strong><span style="border-bottom:0.05em solid">Самые популярные туристические регионы страны:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8141-93ad-ddf814ab1056" class="numbered-list" start="1"><li>Краснодарский край</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8181-8b63-d9f05d03f3c9" class="numbered-list" start="2"><li>Москва</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81af-82a8-ca873850a65d" class="numbered-list" start="3"><li>Московская область</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c5-8675-c78c134db095" class="numbered-list" start="4"><li> Республика Крым</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-816e-8cab-edf4a0b4fbcf" class="numbered-list" start="5"><li>Санкт-Петербург</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8121-bdf0-c601ec8d5db5" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81ef-9d96-e0a1ab22357c" class=""><strong><span style="border-bottom:0.05em solid">Топ-5 регионов по количеству туристов из расчета на 100 человек местного населения:</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b5-b906-c4dbac03b14f" class="numbered-list" start="1"><li>Республика Алтай</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8146-bdcc-fc75eb437308" class="numbered-list" start="2"><li>Республика Карелия</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-816f-b1bf-dfd151ced07f" class="numbered-list" start="3"><li>Санкт-Петербург</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81ea-b8eb-d9c40b4d5fe5" class="numbered-list" start="4"><li>Новгородская область</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8160-a05b-e75d93a356ed" class="numbered-list" start="5"><li>Краснодарский край</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81f3-9f9c-f8ec393a2479" class="">(Впрочем, эта статистика вызывает вопросы)</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8168-b6a3-ef68eb5a0113" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81d7-be26-f037b79ac1ad" class="">Самыми популярными у россиян городами являются всё те же Москва, СПб и Сочи</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81c7-9448-f185298494c0" class=""><strong><span style="border-bottom:0.05em solid">Самые посещаемые города (по количеству туристов на душу населения):</span></strong></p></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8194-ad36-f3db95d611c4" class="numbered-list" start="1"><li>Анапа (57)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8114-8e6a-c97eb4034ffa" class="numbered-list" start="2"><li>Геленджик (55)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-814f-b99a-c8a7faa35cbc" class="numbered-list" start="3"><li>Ялта (35)</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8129-abd3-cc8fc818ba70" class="numbered-list" start="4"><li>Светлогорск</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8107-8d42-cf6f5d4a2497" class="numbered-list" start="5"><li>Алушта</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81a4-9dd3-d02da8e68868" class="numbered-list" start="6"><li>Сочи</li></ol></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8121-818e-eb7dd441de98" class="">
+</p></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-81e1-a7a2-fc4073366456" class=""><strong><span style="border-bottom:0.05em solid">Международный туризм с точки зрения россиян:</span></strong></p></div><div style="display:contents" dir="ltr"><figure id="1c73e57c-5871-815c-9362-dbceb2a12303" class="image" style="text-align:left"><a href="image%208.png"><img style="width:384px" src="image%208.png"/></a></figure></div><div style="display:contents" dir="auto"><p id="1c73e57c-5871-8112-a5e0-d7bf70167cf3" class="">
+</p></div><div style="display:contents" dir="auto"><h2 id="1c73e57c-5871-81f8-9c60-c5f3e22fce9c" class="">Ответы на вопросы:</h2></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81b6-8a3b-e010d831ab0c" class="numbered-list" start="1"><li>Самая зависимая от туризма страна в мире - Мальдивы. Доля туризма в ВВП там составляет около 75%. На втором месте, кстати, Сейшелы.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-8196-80c2-cad6e3acf456" class="numbered-list" start="2"><li>В Европе по доле туризма в ВВП лидируют Монако, Исландия и Хорватия.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-81c1-81a9-c82c1b8b87f5" class="numbered-list" start="3"><li>Среди иностранных туристов, приезжающих в Бангкок, больше всего Малайзийцев, Китайцев, Индийцев, Корейцев и Россиян. Также много граждан Европы.</li></ol></div><div style="display:contents" dir="auto"><ol type="1" id="1c73e57c-5871-819a-be71-ccad002819c0" class="numbered-list" start="4"><li>Гонконг - деловой туризм<br/>Мекка - религиозный туризм<br/>Анталья - рекреационный туризм<br/>Макао - игорный туризм.<br/></li></ol></div></div></article><span class="sans" style="font-size:14px;padding-top:2em"></span></body></html>
